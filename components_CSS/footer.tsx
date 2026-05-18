@@ -1,27 +1,25 @@
-export default function Footer() {  
-  return (  
-<footer style={{
-        backgroundColor: '#1e2937',
-        color: '#cbd5e1',
-        padding: '60px 20px 40px',
-        textAlign: 'center'
-      }}>
-        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-          <div style={{ fontSize: '26px', 
-                        fontWeight: 'bold', 
-                        color: 'white', 
-                        marginBottom: '15px' 
-                    }}>
-            Pet Adoption Care
+export default function Footer() {
+  return (
+    <footer className="bg-base-300 text-base-content mt-auto">
+      <div className="max-w-7xl mx-auto px-6 py-12">
+        <div className="flex flex-col md:flex-row justify-between items-center gap-6">
+          <div>
+            <h2 className="text-2xl font-bold flex items-center gap-2">
+              🐾 PetAdopt
+            </h2>
+            <p className="text-base-content/70 mt-2 max-w-md">
+              Connecting loving homes with pets in need. A university project for Advanced Web Technology.
+            </p>
           </div>
-          <p style={{ maxWidth: '600px', margin: '0 auto 30px' }}>
-            A complete pet adoption platform with registration, pet search, applications, consultations, and favorites.
-          </p>
-          <div style={{ fontSize: '14px', opacity: '0.8' }}>
-            © {new Date().getFullYear()} Pet Adoption Care — Group Project for Advance Programming in Web Technology
+
+          <div className="text-center md:text-right">
+            <p>© {new Date().getFullYear()} Pet Adoption Care</p>
+            <p className="text-sm text-base-content/60">
+              Group Project — Advance Programming in Web Technology
+            </p>
           </div>
         </div>
-      </footer>
-    );
+      </div>
+    </footer>
+  );
 }
-
