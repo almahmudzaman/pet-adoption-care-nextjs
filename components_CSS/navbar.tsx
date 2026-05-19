@@ -1,7 +1,7 @@
 'use client';
 
 import Link from "next/link";
-import { Heart, User, Menu, X, LogOut, Bell } from "lucide-react";
+import { Heart, User, Menu, X, LogOut, Bell, PawPrint } from "lucide-react";
 import { useState, useEffect } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import toast from "react-hot-toast";
@@ -64,7 +64,8 @@ export default function Navbar() {
 
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 text-2xl font-bold text-primary hover:opacity-90 transition">
-            🐾 PetAdopt
+            <PawPrint color="black" />
+ PetAdopt
           </Link>
 
           {/* Desktop Menu */}
